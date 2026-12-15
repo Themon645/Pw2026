@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+.wadah {
+  max-width: 720px;
+  margin: 36px auto;
+  padding: 0 20px;
+}
+
+.header-app {
+  margin-bottom: 20px;
+}
+
+.header-app h1 {
+  margin: 0 0 4px;
+  color: #1b365d;
+  font-size: 26px;
+}
+
+.header-app p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.kartu {
+  margin-bottom: 18px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 5%);
+}
+
+.kartu h2 {
+  margin: 0 0 14px;
+  color: #1b365d;
+  font-size: 17px;
+}
+
+.baris {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.input,
+.select {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.tombol {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #1b365d;
+  color: #fff;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.tombol:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.tombol-filter {
+  padding: 6px 12px;
+  background: #e5e7eb;
+  color: #374151;
+  font-size: 13px;
+}
+
+.tombol-filter.aktif {
+  background: #1b365d;
+  color: #fff;
+}
+
+.tombol-hapus {
+  padding: 6px 10px;
+  background: #dc2626;
+  font-size: 12px;
+}
+
+.daftar-tugas {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item-tugas {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.item-tugas .judul-tugas {
+  flex: 1;
+  font-size: 14px;
+}
+
+.item-tugas .selesai {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.badge {
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.badge-Tinggi {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.badge-Sedang {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge-Rendah {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.galat {
+  margin: 6px 0 0;
+  color: #dc2626;
+  font-size: 12px;
+}
+
+.kosong {
+  padding: 16px 0;
+  color: #6b7280;
+  font-style: italic;
+  text-align: center;
+}
+
+@media (max-width: 520px) {
+  .item-tugas {
+    flex-wrap: wrap;
+  }
+}
